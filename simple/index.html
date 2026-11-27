@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catchments (simple)</title>
+<meta name="description" content="Catchments: tend a wild valley, one tile of life at a time.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e9f0f3">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../catchments.css">
+</head>
+<body>
+<div class="app" id="app">
+  <div class="board" id="board">
+    <canvas id="cv" aria-label="The valley"></canvas>
+    <div id="top">
+      <div class="season"><div class="row"><b id="sName">Spring, year 1</b><small id="sNote"></small></div>
+        <div class="lifebar"><i id="lifeFill"></i></div><div class="lifetext"><b id="lifeNum"></b><span id="payNum"></span></div></div>
+      <button class="glass" id="undoBtn" aria-label="Undo"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+      <button class="glass" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div id="dock"><div class="hand" id="handRow"></div><div class="dockrow"><button class="pill soft" id="putBack">Put back (1 life)</button></div></div>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="sheet" id="sheet" hidden></div>
+  <div id="toast" hidden></div>
+</div>
+<script>window.CATCHMENTS_LOOK = "simple";</script>
+<script src="../catchments.config.js"></script>
+<script src="../catchments.rules.js"></script>
+<script src="../catchments.js"></script>
+</body>
+</html>
